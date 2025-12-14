@@ -1,0 +1,80 @@
+h1{
+    text-align: center;
+    color:aqua;
+    text-transform:capitalize;
+}
+
+#logo{
+    width:60px;
+    height:60px;
+    position:absolute;
+    top:2.5%;
+    left:36%;
+    border-radius:30px;
+}
+video{
+    width:500px;
+    height:250px;
+    padding-top:30px;
+}
+
+
+body{
+    background-color:cadetblue
+}
+
+#bone{
+    position:absolute;
+    left:150px;
+    position:absolute;
+    top:565px;
+}
+
+#btwo{
+    position:absolute;
+    left:600px;
+    position:absolute;
+    top:565px;
+
+}
+
+#bthree{
+    position:absolute;
+    left:1000px;
+    position:absolute;
+    top:565px;
+    
+}
+
+
+#img{
+  
+    #one{
+    width: 370px;
+    height: 168px;
+    margin: 20px;
+    border-radius:30px;
+    
+}
+#two{
+    width: 370px;
+    height: 168px;
+    margin: 20px;
+    border-radius:30px;
+}
+#three{
+    width:370px;
+    height: 168px;
+    margin: 20px;
+    border-radius:30px;
+}
+
+}
+
+#p1{
+    position:absolute;
+    top:50px;
+    left:450px;
+    text-transform:capitalize;
+    padding-top:30px;
+}

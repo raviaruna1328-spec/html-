@@ -1,0 +1,17 @@
+body{
+    background-color:rgb(123, 43, 43);
+}
+
+img{
+    width:790px;
+    height:450px;
+    border-radius:30px;
+}
+table{
+    position:absolute;
+    top:70px;
+    left:815px;
+    width:455px;
+    height:490px;
+    color:red;
+}
